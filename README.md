@@ -1,0 +1,7 @@
+# Lei seca da CF
+
+Texto da Constituição Federal de 1988 (arts. 1º a 250, sem o ADCT e sem os dispositivos revogados), dividido em partes curtas para o widget "Lei seca da CF" no Claude.
+
+- Fonte do texto: edição do Senado Federal, compilada até a Emenda Constitucional nº 139/2026 (licença CC0).
+- `cf/NNN.json`: blocos de 100 partes, em ordem. Cada item é `[referência, parte, total de partes, texto, vezes cobrado, bancas, pergunta]`.
+- As contagens de cobrança vêm do banco de questões do site Meu Vade Mecum (17/12/2026).
